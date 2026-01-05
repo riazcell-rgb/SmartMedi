@@ -1,0 +1,8 @@
+{
+  "name": "Smart Medi - Smart Prescription & Clinic Management",
+  "description": "A comprehensive healthcare management platform featuring a lightning-fast prescription builder, multi-chamber management, telemedicine, and QR-based patient appointments with a premium dark, gold, and green aesthetic.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
